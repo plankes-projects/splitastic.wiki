@@ -9,7 +9,7 @@ Clone the repository:
 * Go into the directory server/ and run (or start the server in your IDE):
 ```
 mvnw install
-java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=server/app/application.properties
+java -jar app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=app/application.properties
 ```
 
 See server/README.md for server specific dev notes.
