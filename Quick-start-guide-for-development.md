@@ -12,6 +12,8 @@ mvnw install
 java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=server/app/application.properties
 ```
 
+See server/README.md for server specific dev notes.
+
 ## Setup Client
 * Create clients/vue/config.ts from clients/vue/config.ts.template
 * Fill clients/vue/config.ts
