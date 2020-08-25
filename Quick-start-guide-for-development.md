@@ -7,10 +7,10 @@ Clone the repository:
 * Fill server/app/application.properties (view server/README.md for more information)
 * install java
 * Go into the directory server/ and run:
->mvnw install
-
-* Start server with:
->java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=server/app/application.properties
+```
+mvnw install
+java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=server/app/application.properties
+```
 
 ## Setup Client
 * Create clients/vue/config.ts from clients/vue/config.ts.template
@@ -18,7 +18,9 @@ Clone the repository:
 * Install npm on your system (https://www.npmjs.com/get-npm)
 * Install vue-cli (https://cli.vuejs.org/)
 * Go into the directory clients/vue/ and run following for a client with code hot reload:
->npm run serve
+```
+npm run serve
+```
 
 ## Development Notes
 #### TODOs:
