@@ -6,7 +6,7 @@ Clone the repository:
 * Create server/app/application.properties from server/app/application.properties.template
 * Fill server/app/application.properties (view server/README.md for more information)
 * install java
-* Go into the directory server/ and run:
+* Go into the directory server/ and run (or start the server in your IDE):
 ```
 mvnw install
 java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=server/app/application.properties
