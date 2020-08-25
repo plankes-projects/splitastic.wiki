@@ -2,6 +2,7 @@ Clone the repository:
 > git clone https://github.com/plankes-projects/splitastic.git
 
 ### Setup Server
+* Prepare a MySQL server
 * Create server/app/application.properties from server/app/application.properties.template
 * Fill server/app/application.properties (view server/README.md for more information)
 * install java
