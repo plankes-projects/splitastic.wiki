@@ -10,7 +10,7 @@ Clone the repository:
 >mvnw install
 
 * Start server with:
->java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=app/application.properties
+>java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=server/app/application.properties
 
 
 ### Setup Client
