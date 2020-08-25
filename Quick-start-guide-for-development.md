@@ -21,6 +21,7 @@ java -jar server/app/target/app-0.0.1-SNAPSHOT.jar --spring.config.location=serv
 ```
 npm run serve
 ```
+See clients/vue/README.md for client specific dev notes.
 
 ## Development Notes
 #### TODOs:
