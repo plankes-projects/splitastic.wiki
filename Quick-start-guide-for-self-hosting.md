@@ -1,4 +1,4 @@
-Clone the repository:
+Clone the repository and switch to stable branch:
 ```
 git clone https://github.com/plankes-projects/splitastic.git
 git checkout stable
