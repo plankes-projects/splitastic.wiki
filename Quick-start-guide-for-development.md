@@ -1,5 +1,7 @@
 Clone the repository:
-> git clone https://github.com/plankes-projects/splitastic.git
+```
+git clone https://github.com/plankes-projects/splitastic.git
+```
 
 ## Setup Server
 * Prepare a MySQL server
@@ -32,3 +34,5 @@ TODOs are tracked on: https://github.com/plankes-projects/splitastic/projects/1
 API endpoints are implemented with server/specification/src/main/resources/openapi.yml (see https://swagger.io/tools/swagger-editor/). Afterwards client and server parts are generated from this file (see readme in server/client).
 #### Fast login
 Use the admin token to enable instant login. See server readme for more details.
+#### Branching standards & conventions
+https://gist.github.com/digitaljhelms/4287848
