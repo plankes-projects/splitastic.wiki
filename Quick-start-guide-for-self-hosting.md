@@ -1,5 +1,8 @@
 Clone the repository:
-> git clone https://github.com/plankes-projects/splitastic.git
+```
+git clone https://github.com/plankes-projects/splitastic.git
+git checkout stable
+```
 
 ### Setup Server
 * Prepare a MySQL server
